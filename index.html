@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Lifeline Health Assistance</title>
+<link rel="stylesheet" href="css/style.css">
+
+<!-- Google Font -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<header class="navbar">
+    <h1 class="logo">❤️ Lifeline Health</h1>
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">About</a>
+        <a href="#">Services</a>
+        <a href="#">Contact</a>
+    </nav>
+</header>
+
+<!-- HERO SECTION -->
+<section class="hero">
+    <div class="hero-content">
+        <h2>Your Health, Our Priority</h2>
+        <p>24/7 Medical Assistance & Emergency Support</p>
+        <button onclick="showAlert()">Book Appointment</button>
+    </div>
+</section>
+
+<!-- SERVICES -->
+<section class="features">
+
+    <div class="card">
+        <img src="images/emg.jpg">
+        <h3>Emergency Care</h3>
+        <p>Immediate medical assistance anytime.</p>
+    </div>
+
+    <div class="card">
+        <img src="images/health.png">
+        <h3>Online Consultation</h3>
+        <p>Talk with doctors remotely.</p>
+    </div>
+
+    <div class="card">
+        <img src="images/mon.jpg">
+        <h3>Health Monitoring</h3>
+        <p>Track your health records easily.</p>
+    </div>
+
+</section>
+
+<section class="bmi-section">
+<h2>BMI Calculator</h2>
+
+<input type="number" id="height" placeholder="Height (cm)">
+<input type="number" id="weight" placeholder="Weight (kg)">
+
+<button onclick="calculateBMI()">Calculate BMI</button>
+
+<h3 id="bmiResult"></h3>
+</section>
+
+<section class="reminder-section">
+<h2>Medicine Reminder</h2>
+
+<input type="text" id="medicineName" placeholder="Medicine Name">
+<input type="time" id="medicineTime">
+
+<button onclick="saveReminder()">Save Reminder</button>
+
+<ul id="reminderList"></ul>
+</section>
+
+
+<section class="emergency">
+<h2>Emergency Contacts</h2>
+
+<div class="emergency-card">
+<a href="tel:108">🚑 Ambulance - 108</a>
+</div>
+
+<div class="emergency-card">
+<a href="tel:100">👮 Police - 100</a>
+</div>
+
+<div class="emergency-card">
+<a href="tel:101">🔥 Fire Service - 101</a>
+</div>
+
+</section>
+
+
+<!-- ABOUT PREVIEW -->
+<section class="about">
+    <img src="images/health.png">
+    <div>
+        <h2>Trusted Healthcare Partner</h2>
+        <p>
+        Lifeline Health Assistance provides reliable medical support,
+        emergency services, and online doctor consultation with
+        modern healthcare technology.
+        </p>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 Lifeline Health Assistance | All Rights Reserved</p>
+</footer>
+
+<script src="js/script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,136 @@
+body {
+    margin:0;
+    font-family:'Poppins', sans-serif;
+    background:#f5f9ff;
+}
+
+/* NAVBAR */
+.navbar{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px 40px;
+    background:#0a7cff;
+    color:white;
+}
+
+.navbar a{
+    color:white;
+    margin-left:20px;
+    text-decoration:none;
+    font-weight:500;
+}
+
+/* HERO */
+.hero{
+    height:85vh;
+    background:url("../images/hero.jpg") center/cover no-repeat;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+    color:white;
+}
+
+.hero-content{
+    background:rgba(0,0,0,0.5);
+    padding:40px;
+    border-radius:12px;
+}
+
+.hero button{
+    padding:12px 25px;
+    border:none;
+    background:#0a7cff;
+    color:white;
+    font-size:16px;
+    cursor:pointer;
+    border-radius:6px;
+}
+
+/* FEATURES */
+.features{
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    padding:60px 20px;
+}
+
+.card{
+    background:white;
+    width:280px;
+    border-radius:12px;
+    overflow:hidden;
+    box-shadow:0 5px 20px rgba(0,0,0,0.1);
+    text-align:center;
+    transition:0.3s;
+}
+
+.card img{
+    width:100%;
+    height:180px;
+    object-fit:cover;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+}
+
+/* ABOUT */
+.about{
+    display:flex;
+    align-items:center;
+    gap:40px;
+    padding:60px;
+}
+
+.about img{
+    width:400px;
+    border-radius:12px;
+}
+
+footer{
+    background:#0a7cff;
+    color:white;
+    text-align:center;
+    padding:15px;
+}
+
+
+.bmi-section,
+.reminder-section,
+.emergency{
+    text-align:center;
+    padding:50px;
+}
+
+input{
+    padding:10px;
+    margin:10px;
+    width:200px;
+}
+
+button{
+    padding:10px 20px;
+    background:#0a7cff;
+    color:white;
+    border:none;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+.emergency-card{
+    background:white;
+    margin:15px auto;
+    padding:15px;
+    width:250px;
+    border-radius:10px;
+    box-shadow:0 3px 10px rgba(0,0,0,0.1);
+}
+
+.emergency-card a{
+    text-decoration:none;
+    font-size:18px;
+    color:#0a7cff;
+    font-weight:bold;
+}
